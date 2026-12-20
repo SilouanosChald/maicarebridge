@@ -1,0 +1,377 @@
+{
+  "resourceType": "Bundle",
+  "id": "example-national-ehr",
+  "type": "document",
+  "timestamp": "2026-11-20T10:00:00Z",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000099",
+      "resource": {
+        "resourceType": "Composition",
+        "status": "final",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "60591-5"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000001"
+        },
+        "date": "2026-11-20T10:00:00Z",
+        "author": [
+          {
+            "display": "Εθνικό Σύστημα ΗΦΥ (παράδειγμα)"
+          }
+        ],
+        "title": "Patient Summary"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000001",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "cy-ehr-55102",
+        "identifier": [
+          {
+            "system": "urn:oid:2.16.196.1.1",
+            "value": "55102"
+          }
+        ],
+        "name": [
+          {
+            "family": "Δοκιμή",
+            "given": [
+              "Ασθενής"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1988-09-02"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000002",
+      "resource": {
+        "resourceType": "AllergyIntolerance",
+        "id": "al-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "387406002",
+              "display": "Sulfonamide"
+            }
+          ],
+          "text": "Σουλφοναμίδες"
+        },
+        "patient": {
+          "reference": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000001"
+        },
+        "reaction": [
+          {
+            "manifestation": [
+              {
+                "text": "Κνίδωση"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000003",
+      "resource": {
+        "resourceType": "Medication",
+        "id": "med-1",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.whocc.no/atc",
+              "code": "N02BE01",
+              "display": "Paracetamol"
+            }
+          ],
+          "text": "Παρακεταμόλη 500 mg"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000004",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "ms-1",
+        "status": "active",
+        "medicationReference": {
+          "reference": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000003"
+        },
+        "subject": {
+          "reference": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000001"
+        },
+        "dosage": [
+          {
+            "text": "1 δισκίο όταν χρειάζεται"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000005",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10",
+              "code": "J45.9",
+              "display": "Asthma, unspecified"
+            },
+            {
+              "system": "http://snomed.info/sct",
+              "code": "195967001",
+              "display": "Asthma"
+            }
+          ],
+          "text": "Άσθμα"
+        },
+        "subject": {
+          "reference": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000001"
+        },
+        "onsetDateTime": "2024-03-15"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000006",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-2",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "resolved"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10",
+              "code": "S62.6",
+              "display": "Fracture of other finger"
+            }
+          ],
+          "text": "Κάταγμα δακτύλου χεριού"
+        },
+        "subject": {
+          "reference": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000001"
+        },
+        "onsetDateTime": "2026-07-02",
+        "note": [
+          {
+            "text": "Τροχαίο με μοτοσικλέτα. Νάρθηκας 4 εβδομάδων."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000007",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-1",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ],
+          "text": "Αιμοσφαιρίνη"
+        },
+        "subject": {
+          "reference": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000001"
+        },
+        "effectiveDateTime": "2026-10-20",
+        "valueQuantity": {
+          "value": 11.8,
+          "unit": "g/dL"
+        },
+        "referenceRange": [
+          {
+            "low": {
+              "value": 12
+            },
+            "high": {
+              "value": 16
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000008",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-2",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2276-4",
+              "display": "Ferritin [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Φερριτίνη"
+        },
+        "subject": {
+          "reference": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000001"
+        },
+        "effectiveDateTime": "2026-10-20",
+        "valueQuantity": {
+          "value": 9,
+          "unit": "ng/mL"
+        },
+        "referenceRange": [
+          {
+            "low": {
+              "value": 15
+            },
+            "high": {
+              "value": 150
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000009",
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "dr-1",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+                "code": "LAB"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Γενική αίματος (Εθνικός ΗΦΥ)"
+        },
+        "subject": {
+          "reference": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000001"
+        },
+        "effectiveDateTime": "2026-10-20",
+        "result": [
+          {
+            "reference": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000007"
+          },
+          {
+            "reference": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000008"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000010",
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "dr-2",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+                "code": "RAD"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Ακτινογραφία αριστερού χεριού"
+        },
+        "subject": {
+          "reference": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000001"
+        },
+        "effectiveDateTime": "2026-07-02",
+        "conclusion": "Κάταγμα μέσης φάλαγγας 4ου δακτύλου χωρίς παρεκτόπιση.",
+        "presentedForm": [
+          {
+            "contentType": "text/plain; charset=utf-8",
+            "data": "zpPPgc6xzrzOvM6/zrXOuc60zq3PgiDOus6sz4TOsc6zzrzOsSDPg8+EzrcgzrzOrc+Dzrcgz4bOrM67zrHOs86zzrEgz4TOv8+FIDTOv8+FIM60zrHOus+Ez43Ou86/z4UuIM6fzrkgzrHPgc64z4HPjs+DzrXOuc+CIM+Hz4nPgc6vz4IgzrXPhc+Bzq7OvM6xz4TOsS4="
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000011",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-1",
+        "status": "current",
+        "type": {
+          "text": "Εξιτήριο ΤΑΕΠ"
+        },
+        "subject": {
+          "reference": "urn:uuid:7d1c6a2e-0000-4000-8000-000000000001"
+        },
+        "date": "2026-07-02T14:30:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "data": "zqDPgc6/z4POrs67zrjOtSDOvM61z4TOrCDOsc+Az4wgz4DPhM+Oz4POtyDOvM61IM68zr/PhM6/z4POuc66zrvOrc+EzrEuIM6kzr/PgM6/zrjOtc+Ezq7OuM63zrrOtSDOvc6sz4HOuM63zrrOsc+CLiDOlc+AzrHOvc6tzrvOtc6zz4fOv8+CIM+DzrUgMiDOtc6yzrTOv868zqzOtM61z4Igz4PPhM6/zr0gzr/Pgc64zr/PgM6xzrnOtM65zrrPjC4="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

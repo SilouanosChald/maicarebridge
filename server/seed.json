@@ -1,0 +1,1494 @@
+{
+  "patients": [
+    {
+      "id": "p1",
+      "name": "Γιώργος Παπαδόπουλος",
+      "birthDate": "1979-04-18",
+      "sex": "Άνδρας",
+      "bloodType": "A+",
+      "phone": "99 123456",
+      "email": "giorgos.papadopoulos@example.com",
+      "address": "Λεωφ. Μακαρίου 45, Λευκωσία",
+      "emergencyContact": "Ελένη (σύζυγος) 99 112233",
+      "history": [
+        "Σκωληκοειδεκτομή (2004)",
+        "Μη καπνιστής",
+        "Οικογενειακό ιστορικό στεφανιαίας νόσου (πατέρας)"
+      ],
+      "allergies": [
+        {
+          "name": "Πενικιλίνη",
+          "reaction": "Εξάνθημα, κνησμός",
+          "severity": "Μέτρια"
+        },
+        {
+          "name": "Γύρη ελιάς",
+          "reaction": "Εποχική ρινίτιδα",
+          "severity": "Ήπια"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Ατορβαστατίνη 10 mg",
+          "dose": "1 δισκίο το βράδυ",
+          "since": "2026-03-12",
+          "active": true
+        },
+        {
+          "name": "Βιταμίνη D3 1000 IU",
+          "dose": "1 κάψουλα ημερησίως",
+          "since": "2026-08-20",
+          "active": true
+        },
+        {
+          "name": "Θειικός σίδηρος 80 mg",
+          "dose": "1 δισκίο ημερησίως",
+          "since": "2025-11-25",
+          "active": false
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "Μαρία Κωνσταντίνου",
+      "birthDate": "1988-09-02",
+      "sex": "Γυναίκα",
+      "bloodType": "O+",
+      "phone": "99 555210",
+      "email": "maria.k@example.com",
+      "address": "Γρίβα Διγενή 12, Λεμεσός",
+      "emergencyContact": "Νίκος (αδελφός) 99 445566",
+      "history": [
+        "Υποθυρεοειδισμός"
+      ],
+      "allergies": [],
+      "medications": [
+        {
+          "name": "Λεβοθυροξίνη 50 mcg",
+          "dose": "1 δισκίο πρωί νηστικά",
+          "since": "2022-05-10",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "Ανδρέας Λοΐζου",
+      "birthDate": "1961-01-27",
+      "sex": "Άνδρας",
+      "bloodType": "B+",
+      "phone": "96 778899",
+      "email": "andreas.loizou@example.com",
+      "address": "Αρχ. Κυπριανού 8, Λάρνακα",
+      "emergencyContact": "Άννα (κόρη) 99 778899",
+      "history": [
+        "Σακχαρώδης διαβήτης τύπου 2",
+        "Υπέρταση"
+      ],
+      "allergies": [
+        {
+          "name": "Ασπιρίνη",
+          "reaction": "Βρογχόσπασμος",
+          "severity": "Σοβαρή"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Μετφορμίνη 850 mg",
+          "dose": "2 φορές ημερησίως",
+          "since": "2019-03-01",
+          "active": true
+        },
+        {
+          "name": "Ραμιπρίλη 5 mg",
+          "dose": "1 φορά ημερησίως",
+          "since": "2020-06-15",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "Ελένη Χαραλάμπους",
+      "birthDate": "1995-12-11",
+      "sex": "Γυναίκα",
+      "bloodType": "A−",
+      "phone": "97 101112",
+      "email": "eleni.ch@example.com",
+      "address": "Στασίνου 3, Λευκωσία",
+      "emergencyContact": "Πέτρος (πατέρας) 99 001122",
+      "history": [],
+      "allergies": [
+        {
+          "name": "Ιβουπροφαίνη",
+          "reaction": "Οίδημα",
+          "severity": "Μέτρια"
+        }
+      ],
+      "medications": []
+    }
+  ],
+  "doctors": [
+    {
+      "id": "d1",
+      "name": "Ανδρέας Γεωργίου",
+      "specialty": "Γενική Ιατρική",
+      "online": true,
+      "onCall": false,
+      "hours": {
+        "1": [
+          [
+            540,
+            780
+          ],
+          [
+            1020,
+            1260
+          ]
+        ],
+        "2": [
+          [
+            540,
+            780
+          ],
+          [
+            1020,
+            1260
+          ]
+        ],
+        "3": [
+          [
+            540,
+            780
+          ]
+        ],
+        "4": [
+          [
+            540,
+            780
+          ],
+          [
+            1020,
+            1260
+          ]
+        ],
+        "5": [
+          [
+            540,
+            840
+          ]
+        ]
+      },
+      "email": "georgiou@maicarebridge.cy",
+      "phone": "22 300100",
+      "office": "Ιατρείο 1, Κλινική mAICareBridge, Λευκωσία"
+    },
+    {
+      "id": "d2",
+      "name": "Χριστίνα Νικολάου",
+      "specialty": "Γενική Ιατρική",
+      "online": true,
+      "onCall": true,
+      "hours": {
+        "0": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "1": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "2": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "3": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "4": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "5": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "6": [
+          [
+            0,
+            1440
+          ]
+        ]
+      },
+      "email": "nikolaou@maicarebridge.cy",
+      "phone": "22 300111",
+      "office": "Ιατρείο 2, Κλινική mAICareBridge, Λευκωσία"
+    },
+    {
+      "id": "d3",
+      "name": "Μαρία Ιωάννου",
+      "specialty": "Καρδιολογία",
+      "online": true,
+      "onCall": false,
+      "hours": {
+        "1": [
+          [
+            600,
+            840
+          ],
+          [
+            1080,
+            1260
+          ]
+        ],
+        "2": [
+          [
+            1080,
+            1260
+          ]
+        ],
+        "3": [
+          [
+            600,
+            840
+          ],
+          [
+            1080,
+            1260
+          ]
+        ],
+        "4": [
+          [
+            600,
+            840
+          ]
+        ]
+      },
+      "email": "ioannou@maicarebridge.cy",
+      "phone": "22 300122",
+      "office": "Καρδιολογικό ιατρείο, Λεμεσός"
+    },
+    {
+      "id": "d4",
+      "name": "Έλενα Πέτρου",
+      "specialty": "Γαστρεντερολογία",
+      "online": true,
+      "onCall": false,
+      "hours": {
+        "2": [
+          [
+            570,
+            900
+          ]
+        ],
+        "4": [
+          [
+            570,
+            900
+          ]
+        ],
+        "5": [
+          [
+            570,
+            900
+          ],
+          [
+            1020,
+            1200
+          ]
+        ]
+      },
+      "email": "petrou@maicarebridge.cy",
+      "phone": "22 300133",
+      "office": "Ιατρείο 1, Κλινική mAICareBridge, Λευκωσία"
+    },
+    {
+      "id": "d5",
+      "name": "Κώστας Αντωνίου",
+      "specialty": "Πνευμονολογία",
+      "online": true,
+      "onCall": false,
+      "hours": {
+        "1": [
+          [
+            480,
+            720
+          ]
+        ],
+        "2": [
+          [
+            480,
+            720
+          ],
+          [
+            960,
+            1140
+          ]
+        ],
+        "3": [
+          [
+            480,
+            720
+          ]
+        ],
+        "4": [
+          [
+            480,
+            720
+          ]
+        ],
+        "5": [
+          [
+            480,
+            720
+          ]
+        ]
+      },
+      "email": "antoniou@maicarebridge.cy",
+      "phone": "22 300144",
+      "office": "Ιατρείο 2, Κλινική mAICareBridge, Λευκωσία"
+    },
+    {
+      "id": "d6",
+      "name": "Σοφία Παναγιώτου",
+      "specialty": "Δερματολογία",
+      "online": false,
+      "onCall": false,
+      "hours": {
+        "1": [
+          [
+            900,
+            1200
+          ]
+        ],
+        "3": [
+          [
+            900,
+            1200
+          ]
+        ],
+        "5": [
+          [
+            900,
+            1200
+          ]
+        ]
+      },
+      "email": "panagiotou@maicarebridge.cy",
+      "phone": "22 300155",
+      "office": "Καρδιολογικό ιατρείο, Λεμεσός"
+    },
+    {
+      "id": "d7",
+      "name": "Νίκος Χριστοδούλου",
+      "specialty": "Νευρολογία",
+      "online": true,
+      "onCall": false,
+      "hours": {
+        "2": [
+          [
+            960,
+            1200
+          ]
+        ],
+        "4": [
+          [
+            960,
+            1200
+          ]
+        ]
+      },
+      "email": "christodoulou@maicarebridge.cy",
+      "phone": "22 300166",
+      "office": "Ιατρείο 1, Κλινική mAICareBridge, Λευκωσία"
+    },
+    {
+      "id": "d8",
+      "name": "Άννα Μιχαήλ",
+      "specialty": "Ορθοπαιδική",
+      "online": true,
+      "onCall": false,
+      "hours": {
+        "1": [
+          [
+            720,
+            1080
+          ]
+        ],
+        "2": [
+          [
+            720,
+            1080
+          ]
+        ],
+        "3": [
+          [
+            720,
+            1080
+          ]
+        ],
+        "4": [
+          [
+            720,
+            1080
+          ]
+        ],
+        "5": [
+          [
+            720,
+            1080
+          ]
+        ]
+      },
+      "email": "michael@maicarebridge.cy",
+      "phone": "22 300177",
+      "office": "Ιατρείο 2, Κλινική mAICareBridge, Λευκωσία"
+    },
+    {
+      "id": "d9",
+      "name": "Πέτρος Ευαγγέλου",
+      "specialty": "Καρδιολογία",
+      "online": true,
+      "onCall": false,
+      "hours": {
+        "2": [
+          [
+            540,
+            780
+          ]
+        ],
+        "5": [
+          [
+            540,
+            780
+          ],
+          [
+            960,
+            1200
+          ]
+        ],
+        "6": [
+          [
+            600,
+            780
+          ]
+        ]
+      },
+      "email": "evangelou@maicarebridge.cy",
+      "phone": "22 300188",
+      "office": "Καρδιολογικό ιατρείο, Λεμεσός"
+    }
+  ],
+  "users": [
+    {
+      "id": "u-p1",
+      "username": "giorgos",
+      "password": "demo1234",
+      "role": "patient",
+      "name": "Γιώργος Παπαδόπουλος",
+      "patientId": "p1",
+      "email": "giorgos@maicarebridge.cy"
+    },
+    {
+      "id": "u-p2",
+      "username": "maria",
+      "password": "demo1234",
+      "role": "patient",
+      "name": "Μαρία Κωνσταντίνου",
+      "patientId": "p2",
+      "email": "maria@maicarebridge.cy"
+    },
+    {
+      "id": "u-p3",
+      "username": "andreas",
+      "password": "demo1234",
+      "role": "patient",
+      "name": "Ανδρέας Λοΐζου",
+      "patientId": "p3",
+      "email": "andreas@maicarebridge.cy"
+    },
+    {
+      "id": "u-p4",
+      "username": "eleni",
+      "password": "demo1234",
+      "role": "patient",
+      "name": "Ελένη Χαραλάμπους",
+      "patientId": "p4",
+      "email": "eleni@maicarebridge.cy"
+    },
+    {
+      "id": "u-d1",
+      "username": "dr.georgiou",
+      "password": "demo1234",
+      "role": "doctor",
+      "name": "Dr. Ανδρέας Γεωργίου",
+      "doctorId": "d1",
+      "email": "georgiou@maicarebridge.cy"
+    },
+    {
+      "id": "u-d2",
+      "username": "dr.nikolaou",
+      "password": "demo1234",
+      "role": "doctor",
+      "name": "Dr. Χριστίνα Νικολάου",
+      "doctorId": "d2",
+      "email": "nikolaou@maicarebridge.cy"
+    },
+    {
+      "id": "u-d3",
+      "username": "dr.ioannou",
+      "password": "demo1234",
+      "role": "doctor",
+      "name": "Dr. Μαρία Ιωάννου",
+      "doctorId": "d3",
+      "email": "ioannou@maicarebridge.cy"
+    },
+    {
+      "id": "u-d4",
+      "username": "dr.petrou",
+      "password": "demo1234",
+      "role": "doctor",
+      "name": "Dr. Έλενα Πέτρου",
+      "doctorId": "d4",
+      "email": "petrou@maicarebridge.cy"
+    },
+    {
+      "id": "u-d5",
+      "username": "dr.antoniou",
+      "password": "demo1234",
+      "role": "doctor",
+      "name": "Dr. Κώστας Αντωνίου",
+      "doctorId": "d5",
+      "email": "antoniou@maicarebridge.cy"
+    },
+    {
+      "id": "u-d6",
+      "username": "dr.panagiotou",
+      "password": "demo1234",
+      "role": "doctor",
+      "name": "Dr. Σοφία Παναγιώτου",
+      "doctorId": "d6",
+      "email": "panagiotou@maicarebridge.cy"
+    },
+    {
+      "id": "u-d7",
+      "username": "dr.christodoulou",
+      "password": "demo1234",
+      "role": "doctor",
+      "name": "Dr. Νίκος Χριστοδούλου",
+      "doctorId": "d7",
+      "email": "christodoulou@maicarebridge.cy"
+    },
+    {
+      "id": "u-d8",
+      "username": "dr.michael",
+      "password": "demo1234",
+      "role": "doctor",
+      "name": "Dr. Άννα Μιχαήλ",
+      "doctorId": "d8",
+      "email": "michael@maicarebridge.cy"
+    },
+    {
+      "id": "u-d9",
+      "username": "dr.evangelou",
+      "password": "demo1234",
+      "role": "doctor",
+      "name": "Dr. Πέτρος Ευαγγέλου",
+      "doctorId": "d9",
+      "email": "evangelou@maicarebridge.cy"
+    },
+    {
+      "id": "u-clinic",
+      "username": "clinic",
+      "password": "demo1234",
+      "role": "clinic",
+      "name": "Γραμματεία κλινικής",
+      "email": "clinic@maicarebridge.cy"
+    },
+    {
+      "id": "u-sys",
+      "username": "admin",
+      "password": "demo1234",
+      "role": "admin",
+      "name": "Διαχειριστής συστήματος",
+      "email": "admin@maicarebridge.cy"
+    }
+  ],
+  "records": [
+    {
+      "id": "r1",
+      "patientId": "p1",
+      "type": "lab",
+      "category": "blood",
+      "title": "Γενική αίματος & βιοχημικός έλεγχος",
+      "date": "2025-11-20",
+      "author": "Εργαστήριο Βιοϊατρική, Λευκωσία",
+      "values": [
+        {
+          "name": "Αιμοσφαιρίνη",
+          "value": 12.9,
+          "unit": "g/dL",
+          "low": 13.5,
+          "high": 17.5
+        },
+        {
+          "name": "Λευκά αιμοσφαίρια",
+          "value": 7.1,
+          "unit": "×10³/μL",
+          "low": 4,
+          "high": 11
+        },
+        {
+          "name": "Αιμοπετάλια",
+          "value": 260,
+          "unit": "×10³/μL",
+          "low": 150,
+          "high": 400
+        },
+        {
+          "name": "Σάκχαρο νηστείας",
+          "value": 98,
+          "unit": "mg/dL",
+          "low": 70,
+          "high": 100
+        },
+        {
+          "name": "LDL χοληστερόλη",
+          "value": 168,
+          "unit": "mg/dL",
+          "low": 0,
+          "high": 130
+        },
+        {
+          "name": "Φερριτίνη",
+          "value": 14,
+          "unit": "ng/mL",
+          "low": 30,
+          "high": 400
+        },
+        {
+          "name": "TSH",
+          "value": 2.1,
+          "unit": "mIU/L",
+          "low": 0.4,
+          "high": 4
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "patientId": "p1",
+      "type": "visit",
+      "category": "visit",
+      "title": "Επίσκεψη στον γενικό ιατρό",
+      "date": "2025-11-25",
+      "author": "d1",
+      "text": "Ο ασθενής αναφέρει κόπωση εδώ και 2 μήνες. Οι εξετάσεις δείχνουν ήπια σιδηροπενική αναιμία και αυξημένη LDL. Έναρξη θειικού σιδήρου 80 mg ημερησίως, διατροφικές συστάσεις για τη χοληστερόλη και επανέλεγχος σε 3 μήνες."
+    },
+    {
+      "id": "r5",
+      "patientId": "p1",
+      "type": "imaging",
+      "category": "xray",
+      "title": "Ακτινογραφία θώρακος",
+      "date": "2026-01-15",
+      "author": "d5",
+      "text": "Καθαρά πνευμονικά πεδία, χωρίς εστίες πύκνωσης ή πλευριτικό υγρό. Φυσιολογικό μέγεθος καρδιακής σκιάς. Ελεύθερες πλευροδιαφραγματικές γωνίες.",
+      "modality": "DX",
+      "bodyPart": "Θώρακας",
+      "impression": "Χωρίς ενεργό πνευμονική βλάβη."
+    },
+    {
+      "id": "r2",
+      "patientId": "p1",
+      "type": "lab",
+      "category": "blood",
+      "title": "Βιοχημικός έλεγχος & λιπιδαιμικό προφίλ",
+      "date": "2026-03-02",
+      "author": "Εργαστήριο Βιοϊατρική, Λευκωσία",
+      "values": [
+        {
+          "name": "Αιμοσφαιρίνη",
+          "value": 13.4,
+          "unit": "g/dL",
+          "low": 13.5,
+          "high": 17.5
+        },
+        {
+          "name": "Σάκχαρο νηστείας",
+          "value": 101,
+          "unit": "mg/dL",
+          "low": 70,
+          "high": 100
+        },
+        {
+          "name": "HbA1c",
+          "value": 5.6,
+          "unit": "%",
+          "low": 4,
+          "high": 5.7
+        },
+        {
+          "name": "LDL χοληστερόλη",
+          "value": 142,
+          "unit": "mg/dL",
+          "low": 0,
+          "high": 130
+        },
+        {
+          "name": "HDL χοληστερόλη",
+          "value": 46,
+          "unit": "mg/dL",
+          "low": 40,
+          "high": 200
+        },
+        {
+          "name": "Φερριτίνη",
+          "value": 22,
+          "unit": "ng/mL",
+          "low": 30,
+          "high": 400
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "patientId": "p1",
+      "type": "imaging",
+      "category": "ecg",
+      "title": "Ηλεκτροκαρδιογράφημα",
+      "date": "2026-03-10",
+      "author": "d3",
+      "text": "Φλεβοκομβικός ρυθμός, 72 σφύξεις/λεπτό. Φυσιολογικός άξονας. Χωρίς ισχαιμικές αλλοιώσεις ή διαταραχές αγωγιμότητας.",
+      "modality": "ECG",
+      "bodyPart": "Καρδιά",
+      "impression": "Φυσιολογικό ηλεκτροκαρδιογράφημα."
+    },
+    {
+      "id": "r7",
+      "patientId": "p1",
+      "type": "imaging",
+      "category": "echo",
+      "title": "Υπερηχογράφημα καρδιάς",
+      "date": "2026-03-10",
+      "author": "d3",
+      "text": "Φυσιολογικές διαστάσεις κοιλοτήτων. Κλάσμα εξώθησης αριστερής κοιλίας 60%. Ήπια ανεπάρκεια μιτροειδούς βαλβίδας, χωρίς αιμοδυναμική σημασία.",
+      "modality": "US",
+      "bodyPart": "Καρδιά",
+      "impression": "Ήπια ανεπάρκεια μιτροειδούς χωρίς αιμοδυναμική σημασία. Φυσιολογική συστολική λειτουργία."
+    },
+    {
+      "id": "r8",
+      "patientId": "p1",
+      "type": "report",
+      "category": "report",
+      "title": "Γνωμάτευση καρδιολόγου",
+      "date": "2026-03-12",
+      "author": "d3",
+      "text": "Ο ασθενής προσήλθε για περιστασιακό αίσθημα παλμών. ΗΚΓ και υπερηχογράφημα χωρίς σημαντικά ευρήματα πέραν ήπιας ανεπάρκειας μιτροειδούς. Λόγω επίμονα αυξημένης LDL και οικογενειακού ιστορικού συστήνεται έναρξη ατορβαστατίνης 10 mg, επανέλεγχος λιπιδίων σε 6 μήνες και Holter 24ώρου αν επιμείνουν οι παλμοί. Επανεκτίμηση υπερηχογραφικά σε 2 χρόνια."
+    },
+    {
+      "id": "r3",
+      "patientId": "p1",
+      "type": "lab",
+      "category": "blood",
+      "title": "Γενική αίματος & βιοχημικός έλεγχος",
+      "date": "2026-08-12",
+      "author": "Εργαστήριο Βιοϊατρική, Λευκωσία",
+      "values": [
+        {
+          "name": "Αιμοσφαιρίνη",
+          "value": 14.1,
+          "unit": "g/dL",
+          "low": 13.5,
+          "high": 17.5
+        },
+        {
+          "name": "Λευκά αιμοσφαίρια",
+          "value": 6.4,
+          "unit": "×10³/μL",
+          "low": 4,
+          "high": 11
+        },
+        {
+          "name": "Σάκχαρο νηστείας",
+          "value": 95,
+          "unit": "mg/dL",
+          "low": 70,
+          "high": 100
+        },
+        {
+          "name": "LDL χοληστερόλη",
+          "value": 118,
+          "unit": "mg/dL",
+          "low": 0,
+          "high": 130
+        },
+        {
+          "name": "Φερριτίνη",
+          "value": 41,
+          "unit": "ng/mL",
+          "low": 30,
+          "high": 400
+        },
+        {
+          "name": "TSH",
+          "value": 1.9,
+          "unit": "mIU/L",
+          "low": 0.4,
+          "high": 4
+        },
+        {
+          "name": "Βιταμίνη D",
+          "value": 24,
+          "unit": "ng/mL",
+          "low": 30,
+          "high": 100
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "patientId": "p1",
+      "type": "lab",
+      "category": "urine",
+      "title": "Γενική ούρων",
+      "date": "2026-08-12",
+      "author": "Εργαστήριο Βιοϊατρική, Λευκωσία",
+      "values": [
+        {
+          "name": "pH",
+          "value": 6,
+          "unit": "",
+          "low": 5,
+          "high": 8
+        },
+        {
+          "name": "Ειδικό βάρος",
+          "value": 1.018,
+          "unit": "",
+          "low": 1.005,
+          "high": 1.03
+        },
+        {
+          "name": "Πρωτεΐνη",
+          "value": "Αρνητική",
+          "unit": "",
+          "low": null,
+          "high": null
+        },
+        {
+          "name": "Γλυκόζη",
+          "value": "Αρνητική",
+          "unit": "",
+          "low": null,
+          "high": null
+        },
+        {
+          "name": "Ερυθρά",
+          "value": "0–1 κ.ο.π.",
+          "unit": "",
+          "low": null,
+          "high": null
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "patientId": "p1",
+      "type": "visit",
+      "category": "visit",
+      "title": "Επανέλεγχος στον γενικό ιατρό",
+      "date": "2026-08-20",
+      "author": "d1",
+      "text": "Σημαντική βελτίωση: η αιμοσφαιρίνη και η φερριτίνη επανήλθαν σε φυσιολογικά επίπεδα και η LDL μειώθηκε στα 118 mg/dL με τη στατίνη. Χαμηλή βιταμίνη D (24 ng/mL). Διακοπή σιδήρου, συνέχιση ατορβαστατίνης, έναρξη βιταμίνης D3 1000 IU ημερησίως. Επανέλεγχος σε 6 μήνες."
+    },
+    {
+      "id": "x1",
+      "patientId": "p1",
+      "type": "diagnosis",
+      "category": "diagnosis",
+      "title": "Υπερχοληστερολαιμία",
+      "date": "2025-11-25",
+      "author": "d1",
+      "status": "Ενεργή",
+      "text": "Υπό αγωγή με ατορβαστατίνη από 03/2026. Τελευταία LDL 118 mg/dL.",
+      "code": "E78.0",
+      "codeSystem": "ICD-10"
+    },
+    {
+      "id": "x2",
+      "patientId": "p1",
+      "type": "diagnosis",
+      "category": "diagnosis",
+      "title": "Ήπια σιδηροπενική αναιμία",
+      "date": "2025-11-25",
+      "author": "d1",
+      "status": "Επιλύθηκε (08/2026)",
+      "text": "Αντιμετωπίστηκε με θειικό σίδηρο για 9 μήνες. Φυσιολογικές τιμές στον έλεγχο Αυγούστου 2026.",
+      "code": "D50.9",
+      "codeSystem": "ICD-10"
+    },
+    {
+      "id": "x3",
+      "patientId": "p1",
+      "type": "diagnosis",
+      "category": "diagnosis",
+      "title": "Ήπια ανεπάρκεια μιτροειδούς",
+      "date": "2026-03-12",
+      "author": "d3",
+      "status": "Παρακολούθηση",
+      "text": "Χωρίς αιμοδυναμική σημασία. Υπερηχογραφικός επανέλεγχος σε 2 χρόνια.",
+      "code": "I34.0",
+      "codeSystem": "ICD-10"
+    },
+    {
+      "id": "x4",
+      "patientId": "p1",
+      "type": "diagnosis",
+      "category": "diagnosis",
+      "title": "Ανεπάρκεια βιταμίνης D",
+      "date": "2026-08-20",
+      "author": "d1",
+      "status": "Ενεργή",
+      "text": "Συμπλήρωμα D3 1000 IU ημερησίως.",
+      "code": "E55.9",
+      "codeSystem": "ICD-10"
+    },
+    {
+      "id": "q1",
+      "patientId": "p2",
+      "type": "lab",
+      "category": "blood",
+      "title": "Θυρεοειδικός έλεγχος",
+      "date": "2026-06-04",
+      "author": "Εργαστήριο Βιοϊατρική, Λευκωσία",
+      "values": [
+        {
+          "name": "TSH",
+          "value": 3.2,
+          "unit": "mIU/L",
+          "low": 0.4,
+          "high": 4
+        },
+        {
+          "name": "FT4",
+          "value": 1.1,
+          "unit": "ng/dL",
+          "low": 0.8,
+          "high": 1.8
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "patientId": "p2",
+      "type": "diagnosis",
+      "category": "diagnosis",
+      "title": "Υποθυρεοειδισμός",
+      "date": "2022-05-10",
+      "author": "d1",
+      "status": "Ενεργή",
+      "text": "Ρυθμισμένος με λεβοθυροξίνη.",
+      "code": "E03.9",
+      "codeSystem": "ICD-10"
+    },
+    {
+      "id": "q3",
+      "patientId": "p3",
+      "type": "lab",
+      "category": "blood",
+      "title": "Γλυκαιμικός έλεγχος",
+      "date": "2026-07-21",
+      "author": "Εργαστήριο Βιοϊατρική, Λευκωσία",
+      "values": [
+        {
+          "name": "Σάκχαρο νηστείας",
+          "value": 132,
+          "unit": "mg/dL",
+          "low": 70,
+          "high": 100
+        },
+        {
+          "name": "HbA1c",
+          "value": 7.1,
+          "unit": "%",
+          "low": 4,
+          "high": 5.7
+        },
+        {
+          "name": "Κρεατινίνη",
+          "value": 1,
+          "unit": "mg/dL",
+          "low": 0.7,
+          "high": 1.3
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "patientId": "p3",
+      "type": "diagnosis",
+      "category": "diagnosis",
+      "title": "Σακχαρώδης διαβήτης τύπου 2",
+      "date": "2019-03-01",
+      "author": "d1",
+      "status": "Ενεργή",
+      "text": "Υπό μετφορμίνη.",
+      "code": "E11.9",
+      "codeSystem": "ICD-10"
+    },
+    {
+      "id": "q5",
+      "patientId": "p4",
+      "type": "visit",
+      "category": "visit",
+      "title": "Επίσκεψη για πονόλαιμο",
+      "date": "2026-02-03",
+      "author": "d2",
+      "text": "Ιογενής φαρυγγίτιδα. Συμπτωματική αγωγή, ενυδάτωση."
+    },
+    {
+      "id": "i1",
+      "patientId": "p1",
+      "type": "imaging",
+      "category": "mri",
+      "title": "Μαγνητική τομογραφία οσφυϊκής μοίρας",
+      "date": "2025-06-04",
+      "author": "d8",
+      "text": "Διατηρημένη η οσφυϊκή λόρδωση. Αφυδάτωση του μεσοσπονδύλιου δίσκου Ο4–Ο5 με μικρή οπίσθια διάχυτη προβολή, χωρίς πίεση των νευρικών ριζών. Ο σπονδυλικός σωλήνας έχει φυσιολογικό εύρος. Οι υπόλοιποι δίσκοι χωρίς ευρήματα.",
+      "modality": "MR",
+      "bodyPart": "Οσφυϊκή μοίρα σπονδυλικής στήλης",
+      "impression": "Ήπια εκφυλιστική δισκοπάθεια Ο4–Ο5 χωρίς νευρική συμπίεση. Συντηρητική αντιμετώπιση."
+    },
+    {
+      "id": "x5",
+      "patientId": "p1",
+      "type": "diagnosis",
+      "category": "diagnosis",
+      "title": "Εκφυλιστική δισκοπάθεια Ο4–Ο5",
+      "date": "2025-06-10",
+      "author": "d8",
+      "status": "Παρακολούθηση",
+      "text": "Φυσικοθεραπεία και άσκηση ενδυνάμωσης κορμού. Επανεκτίμηση αν εμφανιστεί αντανάκλαση στο πόδι.",
+      "code": "M51.3",
+      "codeSystem": "ICD-10"
+    },
+    {
+      "id": "q6",
+      "patientId": "p2",
+      "type": "imaging",
+      "category": "ultrasound",
+      "title": "Υπερηχογράφημα θυρεοειδούς",
+      "date": "2026-06-10",
+      "author": "d1",
+      "text": "Θυρεοειδής φυσιολογικού μεγέθους με ελαφρώς ανομοιογενή ηχοδομή, συμβατή με θυρεοειδίτιδα. Μικρό κυστικό οζίδιο 4 mm στον δεξιό λοβό, χωρίς ασβεστώσεις ή αυξημένη αιμάτωση. Χωρίς παθολογικούς λεμφαδένες.",
+      "modality": "US",
+      "bodyPart": "Θυρεοειδής",
+      "impression": "Ευρήματα θυρεοειδίτιδας. Κυστικό οζίδιο 4 mm, TI-RADS 2 (καλόηθες). Επανέλεγχος σε 2 χρόνια."
+    },
+    {
+      "id": "q7",
+      "patientId": "p2",
+      "type": "imaging",
+      "category": "mri",
+      "title": "Μαγνητική τομογραφία εγκεφάλου",
+      "date": "2025-11-20",
+      "author": "d7",
+      "text": "Χωρίς ευρήματα από το εγκεφαλικό παρέγχυμα. Φυσιολογικό μέγεθος κοιλιών και αύλακων. Χωρίς περιοχές περιορισμένης διάχυσης. Ελεύθερες οι παραρρίνιες κοιλότητες.",
+      "modality": "MR",
+      "bodyPart": "Εγκέφαλος",
+      "impression": "Φυσιολογική μαγνητική εγκεφάλου. Οι πονοκέφαλοι δεν οφείλονται σε δομική βλάβη."
+    },
+    {
+      "id": "q8",
+      "patientId": "p2",
+      "type": "diagnosis",
+      "category": "diagnosis",
+      "title": "Ημικρανία χωρίς αύρα",
+      "date": "2025-11-25",
+      "author": "d7",
+      "status": "Ενεργή",
+      "text": "Ημερολόγιο κεφαλαλγίας. Παρακεταμόλη στην έναρξη της κρίσης.",
+      "code": "G43.0",
+      "codeSystem": "ICD-10"
+    },
+    {
+      "id": "q9",
+      "patientId": "p3",
+      "type": "imaging",
+      "category": "ct",
+      "title": "Αξονική τομογραφία κοιλίας",
+      "date": "2026-02-14",
+      "author": "d1",
+      "text": "Ήπαρ φυσιολογικού μεγέθους με διάχυτα μειωμένη πυκνότητα, συμβατή με λιπώδη διήθηση. Χωρίς εστιακές αλλοιώσεις. Χοληδόχος κύστη, πάγκρεας, σπλήνας και νεφροί χωρίς ευρήματα. Χωρίς ελεύθερο υγρό.",
+      "modality": "CT",
+      "bodyPart": "Κοιλία",
+      "impression": "Λιπώδης διήθηση ήπατος. Κατά τα λοιπά χωρίς παθολογικά ευρήματα."
+    },
+    {
+      "id": "q10",
+      "patientId": "p3",
+      "type": "imaging",
+      "category": "xray",
+      "title": "Ακτινογραφία θώρακος",
+      "date": "2025-12-01",
+      "author": "d1",
+      "text": "Καθαρά πνευμονικά πεδία. Ελαφρώς διευρυμένη αορτή, συμβατή με την ηλικία. Καρδιακή σκιά στα ανώτερα φυσιολογικά όρια.",
+      "modality": "DX",
+      "bodyPart": "Θώρακας",
+      "impression": "Χωρίς οξέα ευρήματα."
+    },
+    {
+      "id": "q11",
+      "patientId": "p3",
+      "type": "diagnosis",
+      "category": "diagnosis",
+      "title": "Λιπώδης διήθηση ήπατος",
+      "date": "2026-02-20",
+      "author": "d1",
+      "status": "Παρακολούθηση",
+      "text": "Μείωση βάρους, έλεγχος γλυκόζης. Επανέλεγχος ηπατικής βιοχημείας σε 6 μήνες.",
+      "code": "K76.0",
+      "codeSystem": "ICD-10"
+    },
+    {
+      "id": "q12",
+      "patientId": "p4",
+      "type": "imaging",
+      "category": "xray",
+      "title": "Ακτινογραφία δεξιού καρπού",
+      "date": "2026-03-02",
+      "author": "d8",
+      "text": "Δύο προβολές του δεξιού καρπού. Χωρίς ορατή καταγματική γραμμή. Φυσιολογικές αρθρικές σχέσεις. Ήπιο οίδημα μαλακών μορίων στη ραχιαία επιφάνεια.",
+      "modality": "DX",
+      "bodyPart": "Δεξιός καρπός",
+      "impression": "Χωρίς κάταγμα. Θλάση μαλακών μορίων."
+    },
+    {
+      "id": "q13",
+      "patientId": "p4",
+      "type": "imaging",
+      "category": "mri",
+      "title": "Μαγνητική τομογραφία αριστερού γόνατος",
+      "date": "2026-04-18",
+      "author": "d8",
+      "text": "Αυξημένο σήμα στο οπίσθιο κέρας του έσω μηνίσκου που φτάνει στην κάτω αρθρική επιφάνεια, συμβατό με ρήξη. Άθικτοι οι χιαστοί και οι πλάγιοι σύνδεσμοι. Μικρή ποσότητα αρθρικού υγρού.",
+      "modality": "MR",
+      "bodyPart": "Αριστερό γόνατο",
+      "impression": "Ρήξη οπισθίου κέρατος έσω μηνίσκου. Μικρή αρθρική συλλογή."
+    },
+    {
+      "id": "q14",
+      "patientId": "p4",
+      "type": "diagnosis",
+      "category": "diagnosis",
+      "title": "Ρήξη έσω μηνίσκου αριστερού γόνατος",
+      "date": "2026-04-22",
+      "author": "d8",
+      "status": "Ενεργή",
+      "text": "Φυσικοθεραπεία 6 εβδομάδων. Αν επιμένει ο πόνος, ορθοπαιδική εκτίμηση για αρθροσκόπηση.",
+      "code": "S83.2",
+      "codeSystem": "ICD-10"
+    },
+    {
+      "id": "q15",
+      "patientId": "p4",
+      "type": "lab",
+      "category": "blood",
+      "title": "Γενική αίματος",
+      "date": "2026-04-10",
+      "author": "Εργαστήριο Βιοϊατρική, Λευκωσία",
+      "values": [
+        {
+          "name": "Αιμοσφαιρίνη",
+          "value": 12.8,
+          "unit": "g/dL",
+          "low": 12,
+          "high": 16
+        },
+        {
+          "name": "Λευκά αιμοσφαίρια",
+          "value": 6.9,
+          "unit": "×10³/μL",
+          "low": 4,
+          "high": 11
+        },
+        {
+          "name": "Αιμοπετάλια",
+          "value": 245,
+          "unit": "×10³/μL",
+          "low": 150,
+          "high": 400
+        },
+        {
+          "name": "CRP",
+          "value": 2.1,
+          "unit": "mg/L",
+          "low": 0,
+          "high": 5
+        }
+      ]
+    },
+    {
+      "id": "x6",
+      "patientId": "p3",
+      "type": "diagnosis",
+      "category": "diagnosis",
+      "title": "Κάταγμα κάτω άκρου κερκίδας",
+      "date": "2026-09-25",
+      "author": "d8",
+      "status": "Επιλύθηκε",
+      "text": "Πτώση στο σπίτι. Γύψος 6 εβδομάδων, χωρίς επιπλοκές.",
+      "code": "S52.5",
+      "codeSystem": "ICD-10"
+    },
+    {
+      "id": "x7",
+      "patientId": "p2",
+      "type": "diagnosis",
+      "category": "diagnosis",
+      "title": "Διάστρεμμα αστραγάλου",
+      "date": "2025-08-14",
+      "author": "d8",
+      "status": "Επιλύθηκε",
+      "text": "Πτώση από ποδήλατο. Ακινητοποίηση και φυσικοθεραπεία.",
+      "code": "S93.4",
+      "codeSystem": "ICD-10"
+    },
+    {
+      "id": "x8",
+      "patientId": "p2",
+      "type": "diagnosis",
+      "category": "diagnosis",
+      "title": "Οξεία φαρυγγίτιδα",
+      "date": "2025-10-02",
+      "author": "d2",
+      "status": "Επιλύθηκε",
+      "text": "Συμπτωματική αγωγή.",
+      "code": "J02.9",
+      "codeSystem": "ICD-10"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "c0",
+      "patientId": "p3",
+      "doctorId": "d1",
+      "type": "chat",
+      "hoursFromNow": 3,
+      "status": "booked",
+      "specialty": "Γενική Ιατρική",
+      "reason": "Ζάλη το πρωί",
+      "summary": {
+        "complaint": "Ζάλη το πρωί",
+        "onset": "2–7 μέρες",
+        "start": "Σταδιακά",
+        "location": "Κεφάλι",
+        "intensity": 4,
+        "character": "Δεν είναι πόνος",
+        "course": "Ίδιο",
+        "triggers": [
+          "Όταν σηκώνομαι όρθιος"
+        ],
+        "other": [
+          "Ζάλη"
+        ],
+        "redflags": [],
+        "before": "Πρώτη φορά",
+        "medication": "Όχι",
+        "urgent": false,
+        "brief": "Ανδρέας Λοΐζου: «Ζάλη το πρωί». Ξεκίνησε σταδιακά πριν από 2–7 μέρες, ένταση 4/10, ίδια πορεία. Χειροτερεύει όταν σηκώνεται όρθιος. Χωρίς σημάδια κινδύνου."
+      }
+    },
+    {
+      "id": "c1",
+      "patientId": "p4",
+      "doctorId": "d1",
+      "type": "chat",
+      "hoursFromNow": -720,
+      "status": "done",
+      "specialty": "Γενική Ιατρική",
+      "reason": "Πόνος στο γόνατο",
+      "summary": null
+    },
+    {
+      "id": "c2",
+      "patientId": "p2",
+      "doctorId": "d1",
+      "type": "chat",
+      "hoursFromNow": -3120,
+      "status": "done",
+      "specialty": "Γενική Ιατρική",
+      "reason": "Πονοκέφαλοι",
+      "summary": null
+    },
+    {
+      "id": "c3",
+      "patientId": "p1",
+      "doctorId": "d3",
+      "type": "chat",
+      "hoursFromNow": -336,
+      "status": "done",
+      "specialty": "Καρδιολογία",
+      "reason": "Παρακολούθηση χοληστερίνης",
+      "summary": null
+    },
+    {
+      "id": "c4",
+      "patientId": "p1",
+      "doctorId": "d2",
+      "type": "chat",
+      "hoursFromNow": -1080,
+      "status": "done",
+      "specialty": "Γενική Ιατρική",
+      "reason": "Κούραση",
+      "summary": null
+    },
+    {
+      "id": "c5",
+      "patientId": "p2",
+      "doctorId": "d7",
+      "type": "chat",
+      "hoursFromNow": -3000,
+      "status": "done",
+      "specialty": "Νευρολογία",
+      "reason": "Πονοκέφαλοι",
+      "summary": null
+    },
+    {
+      "id": "c6",
+      "patientId": "p3",
+      "doctorId": "d4",
+      "type": "chat",
+      "hoursFromNow": -2400,
+      "status": "done",
+      "specialty": "Γαστρεντερολογία",
+      "reason": "Λιπώδες ήπαρ",
+      "summary": null
+    },
+    {
+      "id": "c7",
+      "patientId": "p3",
+      "doctorId": "d8",
+      "type": "chat",
+      "hoursFromNow": -1500,
+      "status": "done",
+      "specialty": "Ορθοπαιδική",
+      "reason": "Πόνος στον καρπό μετά από πτώση",
+      "summary": null
+    },
+    {
+      "id": "c8",
+      "patientId": "p4",
+      "doctorId": "d8",
+      "type": "chat",
+      "hoursFromNow": -5000,
+      "status": "done",
+      "specialty": "Ορθοπαιδική",
+      "reason": "Πόνος στο γόνατο μετά από ποδόσφαιρο",
+      "summary": null
+    },
+    {
+      "id": "c9",
+      "patientId": "p1",
+      "doctorId": "d8",
+      "type": "chat",
+      "hoursFromNow": -3700,
+      "status": "done",
+      "specialty": "Ορθοπαιδική",
+      "reason": "Πόνος στη μέση",
+      "summary": null
+    },
+    {
+      "id": "c10",
+      "patientId": "p1",
+      "doctorId": "d5",
+      "type": "chat",
+      "hoursFromNow": -7600,
+      "status": "done",
+      "specialty": "Πνευμονολογία",
+      "reason": "Βήχας",
+      "summary": null
+    },
+    {
+      "id": "c11",
+      "patientId": "p2",
+      "doctorId": "d3",
+      "type": "chat",
+      "hoursFromNow": -4000,
+      "status": "cancelled",
+      "specialty": "Καρδιολογία",
+      "reason": "Αίσθημα παλμών",
+      "summary": null
+    },
+    {
+      "id": "c12",
+      "patientId": "p2",
+      "doctorId": "d2",
+      "type": "chat",
+      "hoursFromNow": -6100,
+      "status": "done",
+      "specialty": "Γενική Ιατρική",
+      "reason": "Πονόλαιμος",
+      "summary": null
+    },
+    {
+      "id": "c13",
+      "patientId": "p3",
+      "doctorId": "d1",
+      "type": "chat",
+      "hoursFromNow": -2500,
+      "status": "done",
+      "specialty": "Γενική Ιατρική",
+      "reason": "Έλεγχος σακχάρου",
+      "summary": null
+    },
+    {
+      "id": "c14",
+      "patientId": "p1",
+      "doctorId": "d3",
+      "type": "chat",
+      "hoursFromNow": -2200,
+      "status": "done",
+      "specialty": "Καρδιολογία",
+      "reason": "Υπερηχογράφημα καρδιάς",
+      "summary": null
+    },
+    {
+      "id": "c15",
+      "patientId": "p2",
+      "doctorId": "d8",
+      "type": "chat",
+      "hoursFromNow": -2900,
+      "status": "done",
+      "specialty": "Ορθοπαιδική",
+      "reason": "Διάστρεμμα αστραγάλου",
+      "summary": null
+    },
+    {
+      "id": "c16",
+      "patientId": "p4",
+      "doctorId": "d2",
+      "type": "chat",
+      "hoursFromNow": -6900,
+      "status": "done",
+      "specialty": "Γενική Ιατρική",
+      "reason": "Πονόλαιμος",
+      "summary": null
+    }
+  ]
+}
